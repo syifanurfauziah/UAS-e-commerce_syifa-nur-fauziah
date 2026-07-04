@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Terima Kasih | TEUHA STORE</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<style>
+
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+background:#f4f8ff;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+min-height:100vh;
+
+padding:30px;
+
+}
+
+.card{
+
+background:white;
+
+width:100%;
+
+max-width:700px;
+
+padding:50px;
+
+border-radius:25px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+text-align:center;
+
+animation:fade .8s;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.icon{
+
+font-size:90px;
+
+margin-bottom:20px;
+
+}
+
+h1{
+
+color:#2563eb;
+
+margin-bottom:15px;
+
+font-size:40px;
+
+}
+
+p{
+
+line-height:1.8;
+
+margin:10px 0;
+
+color:#555;
+
+}
+
+.order-box{
+
+background:#eef4ff;
+
+padding:25px;
+
+border-radius:18px;
+
+margin:35px 0;
+
+}
+
+.order-box h3{
+
+color:#2563eb;
+
+margin-bottom:10px;
+
+}
+
+.order-number{
+
+font-size:28px;
+
+font-weight:bold;
+
+color:#111;
+
+}
+
+.status{
+
+text-align:left;
+
+margin-top:25px;
+
+background:#fafafa;
+
+padding:20px;
+
+border-radius:15px;
+
+}
+
+.status p{
+
+margin:12px 0;
+
+font-size:16px;
+
+}
+
+.btn{
+
+display:inline-block;
+
+margin-top:35px;
+
+padding:15px 35px;
+
+background:#2563eb;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:50px;
+
+transition:.3s;
+
+font-weight:600;
+
+}
+
+.btn:hover{
+
+background:#1d4ed8;
+
+transform:translateY(-4px);
+
+}
+
+footer{
+
+margin-top:30px;
+
+font-size:14px;
+
+color:#777;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="icon">
+
+✅
+
+</div>
+
+<h1>
+
+Terima Kasih!
+
+</h1>
+
+<p>
+
+Pesanan kamu berhasil dibuat.
+
+</p>
+
+<p>
+
+Terima kasih telah berbelanja di
+
+<b>
+
+💎 TEUHA STORE
+
+</b>
+
+</p>
+
+<div class="order-box">
+
+<h3>
+
+Nomor Pesanan
+
+</h3>
+
+<div
+
+class="order-number"
+
+id="orderNumber">
+
+#TH100001
+
+</div>
+
+</div>
+
+<div class="status">
+
+<p>
+
+✅ Pembayaran berhasil diterima
+
+</p>
+
+<p>
+
+📦 Pesanan sedang diproses oleh admin
+
+</p>
+
+<p>
+
+🚚 Estimasi pengiriman 2 - 5 Hari Kerja
+
+</p>
+
+<p>
+
+📧 Invoice akan dikirim melalui Email
+
+</p>
+
+</div>
+
+<a
+
+href="index.html"
+
+class="btn">
+
+🛍 Belanja Lagi
+
+</a>
+
+<footer>
+
+© 2026 TEUHA STORE | Official TREASURE Merchandise
+
+</footer>
+
+</div>
+
+<script>
+
+const randomOrder=
+
+Math.floor(Math.random()*900000)+100000;
+
+document
+
+.getElementById("orderNumber")
+
+.innerHTML=
+
+"#TH"+randomOrder;
+
+</script>
+
+</body>
+
+</html>

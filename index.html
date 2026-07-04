@@ -1,0 +1,2285 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description"
+content="TEUHA STORE Official TREASURE Merchandise Store">
+
+<meta name="keywords"
+content="TREASURE, KPOP, Album, Photocard, Lightstick, TRUZ">
+
+<meta name="author"
+content="Syifa Nur Fauziah">
+
+<title>💎 TEUHA STORE</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<style>
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#f5f9ff;
+
+color:#222;
+
+overflow-x:hidden;
+
+}
+
+img{
+
+display:block;
+
+max-width:100%;
+
+}
+
+a{
+
+text-decoration:none;
+
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+background:#2563eb;
+
+padding:18px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+z-index:999;
+
+box-shadow:0 5px 15px rgba(0,0,0,.12);
+
+}
+
+.logo{
+
+font-size:30px;
+
+font-weight:700;
+
+color:white;
+
+}
+
+.nav-links{
+
+display:flex;
+
+list-style:none;
+
+gap:28px;
+
+align-items:center;
+
+}
+
+.nav-links a{
+
+color:white;
+
+font-weight:500;
+
+transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+color:#dbeafe;
+
+}
+
+.cart-btn{
+
+background:white;
+
+color:#2563eb;
+
+padding:10px 18px;
+
+border-radius:40px;
+
+font-weight:bold;
+
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+
+height:100vh;
+
+background:
+
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+
+url("Photo(1).jpg.png");
+
+background-size:cover;
+
+background-position:center;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:0 10%;
+
+}
+
+.hero-content{
+
+max-width:760px;
+
+color:white;
+
+}
+
+.hero-content h1{
+
+font-size:58px;
+
+margin-bottom:20px;
+
+font-weight:700;
+
+}
+
+.hero-content p{
+
+font-size:18px;
+
+line-height:1.8;
+
+margin-bottom:28px;
+
+}
+
+.hero-btn{
+
+display:inline-block;
+
+padding:16px 35px;
+
+background:white;
+
+color:#2563eb;
+
+font-weight:600;
+
+border-radius:50px;
+
+transition:.3s;
+
+}
+
+.hero-btn:hover{
+
+transform:translateY(-5px);
+
+background:#dbeafe;
+
+}
+
+/* ===========================
+SECTION
+=========================== */
+
+section{
+
+padding:90px 8%;
+
+}
+
+.title{
+
+text-align:center;
+
+margin-bottom:45px;
+
+}
+
+.title h2{
+
+font-size:40px;
+
+color:#2563eb;
+
+margin-bottom:10px;
+
+}
+
+.title p{
+
+color:#666;
+
+}
+
+/* ===========================
+CATEGORY
+=========================== */
+
+.category-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:25px;
+
+}
+
+.category-card{
+
+background:white;
+
+padding:40px;
+
+text-align:center;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+transition:.3s;
+
+cursor:pointer;
+
+}
+
+.category-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.category-card h3{
+
+margin-top:15px;
+
+color:#2563eb;
+
+}
+
+/* ===========================
+SEARCH
+=========================== */
+
+.search-box{
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+margin-bottom:50px;
+
+}
+
+.search-box input{
+
+width:320px;
+
+padding:14px;
+
+border:1px solid #ddd;
+
+border-radius:12px;
+
+outline:none;
+
+}
+
+.search-box select{
+
+padding:14px;
+
+width:250px;
+
+border:1px solid #ddd;
+
+border-radius:12px;
+
+outline:none;
+
+}
+
+/* ===========================
+PRODUCT
+=========================== */
+
+.products-grid{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(260px,1fr));
+
+gap:30px;
+
+}
+
+.product-card{
+
+background:white;
+
+border-radius:22px;
+
+overflow:hidden;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+transition:.35s;
+
+position:relative;
+
+}
+
+.product-card:hover{
+
+transform:translateY(-10px);
+
+}
+.product-card img{
+
+width:100%;
+
+height:270px;
+
+object-fit:cover;
+
+}
+
+.badge{
+
+position:absolute;
+
+top:15px;
+
+left:15px;
+
+padding:8px 16px;
+
+border-radius:30px;
+
+font-size:13px;
+
+font-weight:600;
+
+color:white;
+
+}
+
+.badge.new{
+
+background:#2563eb;
+
+}
+
+.badge.sale{
+
+background:#ef4444;
+
+}
+
+.badge.best{
+
+background:#f59e0b;
+
+}
+
+.product-info{
+
+padding:20px;
+
+}
+
+.product-info h3{
+
+font-size:20px;
+
+margin-bottom:10px;
+
+}
+
+.rating{
+
+color:#f59e0b;
+
+margin-bottom:10px;
+
+}
+
+.old-price{
+
+color:#999;
+
+text-decoration:line-through;
+
+font-size:14px;
+
+}
+
+.price{
+
+font-size:24px;
+
+font-weight:700;
+
+color:#2563eb;
+
+margin:10px 0;
+
+}
+
+.add-cart{
+
+width:100%;
+
+padding:14px;
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+border-radius:10px;
+
+font-size:15px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.add-cart:hover{
+
+background:#1d4ed8;
+
+}
+
+/* ===========================
+PROMO
+=========================== */
+
+.promo{
+
+background:#2563eb;
+
+color:white;
+
+text-align:center;
+
+border-radius:25px;
+
+padding:60px;
+
+}
+
+.promo h2{
+
+font-size:42px;
+
+margin-bottom:20px;
+
+}
+
+.promo p{
+
+font-size:18px;
+
+}
+
+/* ===========================
+NEWSLETTER
+=========================== */
+
+.newsletter{
+
+text-align:center;
+
+}
+
+.newsletter h2{
+
+font-size:38px;
+
+color:#2563eb;
+
+margin-bottom:15px;
+
+}
+
+.newsletter p{
+
+margin-bottom:30px;
+
+color:#666;
+
+}
+
+.newsletter input{
+
+width:350px;
+
+padding:15px;
+
+border:1px solid #ddd;
+
+border-radius:10px;
+
+outline:none;
+
+}
+
+.newsletter button{
+
+padding:15px 30px;
+
+border:none;
+
+background:#2563eb;
+
+color:white;
+
+border-radius:10px;
+
+margin-left:10px;
+
+cursor:pointer;
+
+}
+
+/* ===========================
+CHECKOUT
+=========================== */
+
+.checkout{
+
+background:white;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+padding:40px;
+
+max-width:700px;
+
+margin:auto;
+
+}
+
+.checkout input,
+
+.checkout textarea,
+
+.checkout select{
+
+width:100%;
+
+padding:14px;
+
+margin:12px 0;
+
+border:1px solid #ddd;
+
+border-radius:10px;
+
+outline:none;
+
+}
+
+.checkout button{
+
+width:100%;
+
+padding:16px;
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+
+font-size:17px;
+
+}
+
+.checkout button:hover{
+
+background:#1d4ed8;
+
+}
+
+/* ===========================
+CART SIDEBAR
+=========================== */
+
+.cart-sidebar{
+
+position:fixed;
+
+top:0;
+
+right:-420px;
+
+width:380px;
+
+height:100vh;
+
+background:white;
+
+padding:25px;
+
+overflow-y:auto;
+
+box-shadow:-5px 0 20px rgba(0,0,0,.2);
+
+transition:.4s;
+
+z-index:9999;
+
+}
+
+.cart-sidebar.active{
+
+right:0;
+
+}
+
+.cart-header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:20px;
+
+}
+
+.close-cart{
+
+font-size:28px;
+
+cursor:pointer;
+
+color:#ef4444;
+
+}
+
+.cart-item{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin:18px 0;
+
+padding-bottom:15px;
+
+border-bottom:1px solid #eee;
+
+}
+
+.cart-total{
+
+font-size:22px;
+
+font-weight:bold;
+
+color:#2563eb;
+
+margin:25px 0;
+
+}
+
+.checkout-cart{
+
+width:100%;
+
+padding:14px;
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+
+}
+/* ===========================
+FOOTER
+=========================== */
+
+footer{
+
+background:#2563eb;
+
+color:white;
+
+padding:60px 8% 30px;
+
+margin-top:80px;
+
+}
+
+.footer-container{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:40px;
+
+}
+
+.footer-box h3{
+
+margin-bottom:20px;
+
+font-size:22px;
+
+}
+
+.footer-box p{
+
+margin:10px 0;
+
+line-height:1.8;
+
+}
+
+.footer-box a{
+
+display:block;
+
+color:white;
+
+margin:8px 0;
+
+transition:.3s;
+
+}
+
+.footer-box a:hover{
+
+padding-left:8px;
+
+}
+
+.social{
+
+display:flex;
+
+gap:15px;
+
+margin-top:15px;
+
+}
+
+.social a{
+
+width:45px;
+
+height:45px;
+
+border-radius:50%;
+
+background:white;
+
+color:#2563eb;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-weight:bold;
+
+font-size:18px;
+
+}
+
+.copy{
+
+text-align:center;
+
+margin-top:40px;
+
+padding-top:20px;
+
+border-top:1px solid rgba(255,255,255,.3);
+
+font-size:14px;
+
+}
+
+/* ===========================
+TOAST
+=========================== */
+
+.toast{
+
+position:fixed;
+
+bottom:25px;
+
+right:25px;
+
+background:#16a34a;
+
+color:white;
+
+padding:16px 24px;
+
+border-radius:10px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+opacity:0;
+
+visibility:hidden;
+
+transition:.3s;
+
+z-index:99999;
+
+}
+
+.toast.show{
+
+opacity:1;
+
+visibility:visible;
+
+}
+
+/* ===========================
+SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#2563eb;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#eef3ff;
+
+}
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+.hero-content h1{
+
+font-size:46px;
+
+}
+
+.nav-links{
+
+gap:18px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+
+flex-direction:column;
+
+gap:18px;
+
+padding:20px;
+
+}
+
+.nav-links{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+.hero{
+
+padding-top:120px;
+
+height:auto;
+
+padding-bottom:80px;
+
+}
+
+.hero-content h1{
+
+font-size:34px;
+
+}
+
+.hero-content p{
+
+font-size:16px;
+
+}
+
+.search-box input,
+
+.search-box select{
+
+width:100%;
+
+}
+
+.newsletter input{
+
+width:100%;
+
+margin-bottom:15px;
+
+}
+
+.newsletter button{
+
+width:100%;
+
+margin-left:0;
+
+}
+
+.cart-sidebar{
+
+width:100%;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.title h2{
+
+font-size:30px;
+
+}
+
+.product-card img{
+
+height:220px;
+
+}
+
+.hero-btn{
+
+display:block;
+
+width:100%;
+
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- ===========================
+     NAVBAR
+=========================== -->
+
+<nav class="navbar">
+
+<a href="#" class="logo">
+
+💎 TEUHA STORE
+
+</a>
+
+<ul class="nav-links">
+
+<li>
+<a href="#home">Home</a>
+</li>
+
+<li>
+<a href="#category">Kategori</a>
+</li>
+
+<li>
+<a href="#product">Produk</a>
+</li>
+
+<li>
+<a href="#checkout">Checkout</a>
+</li>
+
+<li>
+
+<a href="#"
+
+class="cart-btn"
+
+onclick="toggleCart()">
+
+🛒
+
+<span id="cartCount">
+
+0
+
+</span>
+
+</a>
+
+</li>
+
+</ul>
+
+</nav>
+
+<!-- ===========================
+     HERO
+=========================== -->
+
+<section
+
+class="hero"
+
+id="home">
+
+<div
+
+class="hero-content">
+
+<h1>
+
+Official TREASURE Merchandise Store
+
+</h1>
+
+<p>
+
+Temukan koleksi resmi TREASURE mulai dari Album, Photocard, Fashion, Lightstick hingga karakter TRUZ dengan kualitas terbaik.
+
+</p>
+
+<a
+
+href="#product"
+
+class="hero-btn">
+
+Belanja Sekarang
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     CATEGORY
+=========================== -->
+
+<section id="category">
+
+<div class="title">
+
+<h2>
+
+Kategori Produk
+
+</h2>
+
+<p>
+
+Pilih kategori merchandise favoritmu
+
+</p>
+
+</div>
+
+<div class="category-grid">
+
+<div class="category-card">
+
+💿
+
+<h3>
+
+Album
+
+</h3>
+
+</div>
+
+<div class="category-card">
+
+👕
+
+<h3>
+
+Fashion
+
+</h3>
+
+</div>
+
+<div class="category-card">
+
+💎
+
+<h3>
+
+Official Merch
+
+</h3>
+
+</div>
+
+<div class="category-card">
+
+🧸
+
+<h3>
+
+TRUZ
+
+</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     SEARCH
+=========================== -->
+
+<section>
+
+<div class="search-box">
+
+<input
+
+type="text"
+
+id="searchInput"
+
+placeholder="Cari merchandise...">
+
+<select
+
+id="categoryFilter">
+
+<option value="">
+
+Semua Kategori
+
+</option>
+
+<option value="Album">
+
+Album
+
+</option>
+
+<option value="Fashion">
+
+Fashion
+
+</option>
+
+<option value="Official Merch">
+
+Official Merch
+
+</option>
+
+<option value="TRUZ">
+
+TRUZ
+
+</option>
+
+</select>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     PRODUCT
+=========================== -->
+
+<section id="product">
+
+<div class="title">
+
+<h2>
+
+Best Seller Product
+
+</h2>
+
+<p>
+
+Official Merchandise TREASURE
+
+</p>
+
+</div>
+
+<div
+
+class="products-grid"
+
+id="productsContainer">
+
+<!--
+Produk akan dibuat otomatis menggunakan JavaScript
+-->
+
+</div>
+
+</section>
+
+<!-- ===========================
+     PROMO
+=========================== -->
+
+<section class="promo">
+
+<h2>
+
+🔥 DISKON 20%
+
+</h2>
+
+<p>
+
+Belanja minimal
+
+<b>
+
+Rp1.000.000
+
+</b>
+
+dapat potongan
+
+<b>
+
+20%
+
+</b>
+
+untuk seluruh Official Merchandise.
+
+</p>
+
+</section>
+
+<!-- ===========================
+     NEWSLETTER
+=========================== -->
+
+<section class="newsletter">
+
+<h2>
+
+Subscribe Newsletter
+
+</h2>
+
+<p>
+
+Jangan lewatkan merchandise terbaru TREASURE.
+
+</p>
+
+<input
+
+type="email"
+
+placeholder="Masukkan Email">
+
+<button>
+
+Subscribe
+
+</button>
+
+</section>
+<!-- ===========================
+     CART SIDEBAR
+=========================== -->
+
+<div
+id="cartSidebar"
+class="cart-sidebar">
+
+<div class="cart-header">
+
+<h2>
+
+🛒 Keranjang
+
+</h2>
+
+<span
+class="close-cart"
+onclick="toggleCart()">
+
+✖
+
+</span>
+
+</div>
+
+<hr>
+
+<br>
+
+<div id="cartItems">
+
+<p>
+
+Keranjang masih kosong.
+
+</p>
+
+</div>
+
+<div class="cart-total">
+
+Total :
+
+Rp
+
+<span id="cartTotal">
+
+0
+
+</span>
+
+</div>
+
+<button
+
+class="checkout-cart"
+
+onclick="goCheckout()">
+
+Checkout
+
+</button>
+
+</div>
+
+<!-- ===========================
+     CHECKOUT
+=========================== -->
+
+<section id="checkout">
+
+<div class="title">
+
+<h2>
+
+Checkout
+
+</h2>
+
+<p>
+
+Lengkapi data berikut sebelum membuat pesanan.
+
+</p>
+
+</div>
+
+<div class="checkout">
+
+<form id="checkoutForm">
+
+<input
+type="text"
+placeholder="Nama Lengkap"
+required>
+
+<input
+type="email"
+placeholder="Email"
+required>
+
+<input
+type="tel"
+placeholder="Nomor HP"
+required>
+
+<textarea
+rows="5"
+placeholder="Alamat Lengkap"
+required>
+
+</textarea>
+
+<select
+id="paymentMethod"
+required>
+
+<option value="">
+
+Pilih Metode Pembayaran
+
+</option>
+
+<option value="bank">
+
+Transfer Bank
+
+</option>
+
+<option value="dana">
+
+DANA
+
+</option>
+
+<option value="ovo">
+
+OVO
+
+</option>
+
+<option value="gopay">
+
+GoPay
+
+</option>
+
+<option value="cod">
+
+Cash On Delivery (COD)
+
+</option>
+
+</select>
+
+<div
+id="paymentInfo"
+style="margin:15px 0;color:#2563eb;font-weight:600;">
+
+</div>
+
+<button
+type="submit">
+
+Buat Pesanan
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- ===========================
+     FOOTER
+=========================== -->
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-box">
+
+<h3>
+
+💎 TEUHA STORE
+
+</h3>
+
+<p>
+
+Official TREASURE Merchandise Store yang menyediakan album, photocard, fashion, lightstick dan official merchandise.
+
+</p>
+
+</div>
+
+<div class="footer-box">
+
+<h3>
+
+Menu
+
+</h3>
+
+<a href="#home">
+
+Home
+
+</a>
+
+<a href="#category">
+
+Kategori
+
+</a>
+
+<a href="#product">
+
+Produk
+
+</a>
+
+<a href="#checkout">
+
+Checkout
+
+</a>
+
+</div>
+
+<div class="footer-box">
+
+<h3>
+
+Hubungi Kami
+
+</h3>
+
+<p>
+
+📧 info@teuhastore.com
+
+</p>
+
+<p>
+
+📱 +62 838-2242-0681
+
+</p>
+
+<p>
+
+📍 Bandung, Indonesia
+
+</p>
+
+<div class="social">
+
+<a href="#">
+
+IG
+
+</a>
+
+<a href="#">
+
+TT
+
+</a>
+
+<a href="#">
+
+YT
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="copy">
+
+© 2026 TEUHA STORE | All Rights Reserved.
+
+</div>
+
+</footer>
+
+<!-- ===========================
+     TOAST
+=========================== -->
+
+<div
+id="toast"
+class="toast">
+
+✅ Produk berhasil ditambahkan ke keranjang.
+
+</div>
+
+<script>
+    // ===========================
+// DATA PRODUK
+// ===========================
+
+const products = [
+
+{
+id:1,
+name:"TREASURE Love Pulse Album",
+price:300000,
+oldPrice:350000,
+category:"Album",
+badge:"new",
+rating:"★★★★★",
+img:"Photo(2).jpg.jpg"
+},
+
+{
+id:2,
+name:"TREASURE Reboot Album",
+price:900000,
+oldPrice:1000000,
+category:"Album",
+badge:"best",
+rating:"★★★★★",
+img:"Photo(10).jpg.jpg"
+},
+
+{
+id:3,
+name:"TREASURE New Wav Album",
+price:450000,
+oldPrice:500000,
+category:"Album",
+badge:"sale",
+rating:"★★★★★",
+img:"Photo(7).jpg.jpg"
+},
+
+{
+id:4,
+name:"Official Lightstick",
+price:800000,
+oldPrice:900000,
+category:"Official Merch",
+badge:"best",
+rating:"★★★★★",
+img:"Photo(6).jpg.jpg"
+},
+
+{
+id:5,
+name:"Official Photocard Set",
+price:350000,
+oldPrice:420000,
+category:"Official Merch",
+badge:"new",
+rating:"★★★★★",
+img:"Photo(5).jpg.jpg"
+},
+
+{
+id:6,
+name:"TREASURE Varsity Jacket",
+price:1500000,
+oldPrice:1700000,
+category:"Fashion",
+badge:"best",
+rating:"★★★★★",
+img:"Photo(3).jpg.jpg"
+},
+
+{
+id:7,
+name:"TREASURE Official T-Shirt",
+price:650000,
+oldPrice:750000,
+category:"Fashion",
+badge:"sale",
+rating:"★★★★★",
+img:"Photo(11).jpg.jpg"
+},
+
+{
+id:8,
+name:"TRUZ Plush Doll",
+price:550000,
+oldPrice:650000,
+category:"TRUZ",
+badge:"new",
+rating:"★★★★★",
+img:"Photo(4).jpg.jpg"
+},
+
+{
+id:9,
+name:"TRUZ Keyring",
+price:250000,
+oldPrice:300000,
+category:"TRUZ",
+badge:"sale",
+rating:"★★★★★",
+img:"Photo(9).jpg.jpg"
+},
+
+{
+id:10,
+name:"TREASURE Acrylic Stand",
+price:400000,
+oldPrice:500000,
+category:"Official Merch",
+badge:"best",
+rating:"★★★★★",
+img:"Photo(8).jpg.jpg"
+}
+
+];
+
+// ===========================
+// CART
+// ===========================
+
+let cart =
+JSON.parse(localStorage.getItem("cart")) || [];
+
+// ===========================
+// TAMPILKAN PRODUK
+// ===========================
+
+function displayProducts(data){
+
+const container =
+document.getElementById("productsContainer");
+
+container.innerHTML="";
+
+data.forEach(product=>{
+
+container.innerHTML+=`
+
+<div class="product-card">
+
+<span class="badge ${product.badge}">
+
+${product.badge.toUpperCase()}
+
+</span>
+
+<img src="${product.img}" alt="${product.name}">
+
+<div class="product-info">
+
+<h3>
+
+${product.name}
+
+</h3>
+
+<div class="rating">
+
+${product.rating}
+
+</div>
+
+<p class="old-price">
+
+Rp ${product.oldPrice.toLocaleString("id-ID")}
+
+</p>
+
+<p class="price">
+
+Rp ${product.price.toLocaleString("id-ID")}
+
+</p>
+
+<button
+
+class="add-cart"
+
+onclick="addToCart(${product.id})">
+
+Tambah ke Keranjang
+
+</button>
+
+</div>
+
+</div>
+
+`;
+
+});
+
+}
+
+displayProducts(products);
+// ===========================
+// ADD TO CART
+// ===========================
+
+function addToCart(id){
+
+const product=
+products.find(item=>item.id===id);
+
+cart.push(product);
+
+saveCart();
+
+updateCart();
+
+showToast();
+
+}
+
+// ===========================
+// UPDATE CART
+// ===========================
+
+function updateCart(){
+
+const cartItems=
+document.getElementById("cartItems");
+
+cartItems.innerHTML="";
+
+let total=0;
+
+cart.forEach((item,index)=>{
+
+total+=item.price;
+
+cartItems.innerHTML+=`
+
+<div class="cart-item">
+
+<div>
+
+<b>${item.name}</b>
+
+<br>
+
+Rp ${item.price.toLocaleString("id-ID")}
+
+</div>
+
+<button onclick="removeCart(${index})">
+
+Hapus
+
+</button>
+
+</div>
+
+`;
+
+});
+
+document.getElementById("cartTotal").textContent=
+total.toLocaleString("id-ID");
+
+document.getElementById("cartCount").textContent=
+cart.length;
+
+}
+
+// ===========================
+// HAPUS CART
+// ===========================
+
+function removeCart(index){
+
+cart.splice(index,1);
+
+saveCart();
+
+updateCart();
+
+}
+
+// ===========================
+// LOCAL STORAGE
+// ===========================
+
+function saveCart(){
+
+localStorage.setItem(
+
+"cart",
+
+JSON.stringify(cart)
+
+);
+
+}
+
+// ===========================
+// TOGGLE CART
+// ===========================
+
+function toggleCart(){
+
+document
+
+.getElementById("cartSidebar")
+
+.classList.toggle("active");
+
+}
+
+// ===========================
+// SEARCH
+// ===========================
+
+document
+
+.getElementById("searchInput")
+
+.addEventListener("keyup",function(){
+
+const keyword=
+this.value.toLowerCase();
+
+const filtered=
+
+products.filter(product=>
+
+product.name
+
+.toLowerCase()
+
+.includes(keyword)
+
+);
+
+displayProducts(filtered);
+
+});
+
+// ===========================
+// FILTER
+// ===========================
+
+document
+
+.getElementById("categoryFilter")
+
+.addEventListener("change",function(){
+
+const value=
+this.value;
+
+if(value===""){
+
+displayProducts(products);
+
+return;
+
+}
+
+const filtered=
+
+products.filter(product=>
+
+product.category===value
+
+);
+
+displayProducts(filtered);
+
+});
+
+// ===========================
+// TOAST
+// ===========================
+
+function showToast(){
+
+const toast=
+document.getElementById("toast");
+
+toast.classList.add("show");
+
+setTimeout(()=>{
+
+toast.classList.remove("show");
+
+},2000);
+
+}
+
+// ===========================
+// GO CHECKOUT
+// ===========================
+
+function goCheckout(){
+
+if(cart.length===0){
+
+alert("Keranjang masih kosong!");
+
+return;
+
+}
+
+document
+
+.getElementById("checkout")
+
+.scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+}
+
+// ===========================
+// PAYMENT
+// ===========================
+
+document
+
+.getElementById("paymentMethod")
+
+.addEventListener("change",function(){
+
+const info=
+
+document.getElementById("paymentInfo");
+
+switch(this.value){
+
+case "bank":
+
+info.innerHTML=`
+
+<b>Transfer Bank</b><br>
+
+BCA : 1234567890<br>
+
+a.n TEUHA STORE
+
+`;
+
+break;
+
+case "dana":
+
+info.innerHTML=`
+
+<b>DANA</b><br>
+
+08123456789
+
+`;
+
+break;
+
+case "ovo":
+
+info.innerHTML=`
+
+<b>OVO</b><br>
+
+08123456789
+
+`;
+
+break;
+
+case "gopay":
+
+info.innerHTML=`
+
+<b>GoPay</b><br>
+
+08123456789
+
+`;
+
+break;
+
+case "cod":
+
+info.innerHTML=`
+
+<b>Cash On Delivery</b><br>
+
+Bayar langsung kepada kurir.
+
+`;
+
+break;
+
+default:
+
+info.innerHTML="";
+
+}
+
+});
+
+// ===========================
+// SUBMIT CHECKOUT
+// ===========================
+
+document
+
+.getElementById("checkoutForm")
+
+.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+localStorage.removeItem("cart");
+
+cart=[];
+
+window.location.href="thankyou.html";
+
+});
+
+// ===========================
+// LOAD PERTAMA
+// ===========================
+
+updateCart();
+// ===========================
+// TAMPILKAN CART SAAT HALAMAN DIBUKA
+// ===========================
+
+window.onload=function(){
+
+updateCart();
+
+displayProducts(products);
+
+}
+
+// ===========================
+// TUTUP SIDEBAR JIKA KLIK DI LUAR
+// ===========================
+
+window.onclick=function(e){
+
+const sidebar=
+document.getElementById("cartSidebar");
+
+const cartBtn=
+document.querySelector(".cart-btn");
+
+if(
+
+sidebar.classList.contains("active")
+
+&&
+
+!sidebar.contains(e.target)
+
+&&
+
+!cartBtn.contains(e.target)
+
+){
+
+sidebar.classList.remove("active");
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
